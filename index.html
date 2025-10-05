@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kỷ niệm 2 năm của Lâm & Minh Anh</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-color: #1b1026;
+      --accent: #ff6b81;
+      --text: #fff;
+      --card: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #1b1026 0%, #22162f 60%);
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:980px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 420px;
+    }
+
+    @media (max-width:880px){
+      .wrap{grid-template-columns:1fr; padding-bottom:20px}
+      .right{order:2}
+      .left{order:1}
+    }
+
+    .left{padding:48px; position:relative;}
+    h1{font-size:34px; margin-bottom:8px;}
+    .sub{color:rgba(255,255,255,0.78); margin-bottom:20px; font-size:15px;}
+
+    .meta{margin:18px 0 28px; display:flex; gap:12px; flex-wrap:wrap;}
+    .meta .pill{
+      background:var(--card);
+      padding:8px 12px;
+      border-radius:999px;
+      font-weight:500;
+      font-size:14px;
+      color:rgba(255,255,255,0.95);
+    }
+
+    .message{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.015));
+      padding:18px;
+      border-radius:12px;
+      line-height:1.6;
+      color:rgba(255,255,255,0.95);
+      margin-bottom:18px;
+    }
+
+    .actions{display:flex; gap:10px; flex-wrap:wrap; align-items:center;}
+    .btn{
+      background:var(--accent);
+      border:none;
+      color:#fff;
+      padding:10px 16px;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:600;
+      box-shadow: 0 6px 18px rgba(255,107,129,0.18);
+    }
+    .btn.secondary{
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.08);
+      color:rgba(255,255,255,0.95);
+    }
+
+    .right{
+      background:linear-gradient(180deg, rgba(0,0,0,0.1), transparent);
+      padding:28px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .card{text-align:center;}
+    .photo{
+      width:240px; height:240px;
+      margin:0 auto 16px;
+      border-radius:50%;
+      overflow:hidden;
+      border:6px solid rgba(255,255,255,0.06);
+      box-shadow:0 10px 30px rgba(0,0,0,0.5), 0 0 30px rgba(255,107,129,0.06) inset;
+      background-size:cover;
+      background-position:center;
+    }
+    .names{font-weight:700;font-size:18px;margin-bottom:8px}
+    .date{color:rgba(255,255,255,0.72);margin-bottom:14px}
+
+    .heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  transform: rotate(-45deg);
+  animation: floatUp var(--t, 4s) linear infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -10px;
+  left: 0;
+}
+
+.heart::after {
+  top: 0;
+  left: 10px;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-400px) scale(1.4); opacity: 0; }
+}
+
+    footer{margin-top:18px;color:rgba(255,255,255,0.6);font-size:13px;}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="left">
+      <div class="hearts" id="hearts"></div>
+
+      <h1>Chúc mừng kỷ niệm hai năm</h1>
+      <div class="sub">Một ngày thật đặc biệt của Tùng Lâm và Minh Anh 💖</div>
+
+      <div class="meta">
+        <div class="pill">Hai năm rồi đó bây bê</div>
+        <div class="pill">07/10/2025</div>
+        <div class="pill">Yêu bé Minh Anh vl</div>
+      </div>
+
+      <div class="message" id="msg">
+        Cảm ơn em vì hai năm nay nhiều buồn vui, yêu thương và kỷ niệm. 💞
+      </div>
+
+      <footer>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <div class="photo" style="background-image:url('happy anni.png');"></div>
+        <div class="names">Tùng Lâm ❤️ Minh Anh</div>
+        <div class="date">Kể từ 07/10/2023</div>
+        <div style="font-size:14px; color:rgba(255,255,255,0.85)">Hai năm và sẽ còn nhiều hơn thế nữa 💕</div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgmusic" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/09/audio_f2a5b8b4a7.mp3?filename=romantic-piano-11209.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+const hearts = document.getElementById("hearts");
+
+function spawnHeart() {
+  const h = document.createElement("div");
+  h.innerHTML = `<svg viewBox="0 0 24 24" width="24" height="24" fill="#ff6b81">
+    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+    2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09
+    C13.09 3.81 14.76 3 16.5 3
+    19.58 3 22 5.42 22 8.5
+    c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+  </svg>`;
+
+  const size = 20 + Math.random() * 20;
+  h.style.position = "absolute";
+  h.style.left = Math.random() * 90 + "%";
+  h.style.bottom = "0";
+  h.style.width = size + "px";
+  h.style.height = size + "px";
+  h.style.opacity = 0.8;
+  h.style.animation = `floatUp ${3 + Math.random() * 3}s linear`;
+  hearts.appendChild(h);
+
+  setTimeout(() => h.remove(), 6000);
+}
+
+setInterval(spawnHeart, 600);
+
+</script>
+
+</body>
+</html>
